@@ -13,6 +13,20 @@ Click for the [full video](previews/demo.mp4).*
 | [`ultrawide-2560x1440`](ultrawide-2560x1440) | 2560x1440 | Ultrawide (21:9) games on a 16:9 canvas with a bar above and below. The garland hangs under the top bar, the tree and the snow sit on the bottom bar. |
 | [`regular-1920x1080`](regular-1920x1080) | 1920x1080 | Normal full-screen 16:9 games. The garland hangs from the top edge, the tree and the snow sit on the bottom edge. |
 
+## Colours
+
+Five colour sets, for both sizes: `classic`, `blue`, `gold`, `purple` and `pink`.
+
+![The five colour sets side by side](previews/colours.jpg)
+
+[![All five colours in OBS](previews/colours.webp)](previews/colours.mp4)
+
+*The regular version in OBS. Click for the [full video](previews/colours.mp4).*
+
+To pick one, change `theme` in `index.html`. The [guide](GUIDE.md#change-the-colours) shows how.
+
+## The two sizes
+
 **Ultrawide**
 
 ![Ultrawide version](previews/ultrawide.jpg)
@@ -34,7 +48,7 @@ The coloured backgrounds are only there for the pictures. The overlay itself is 
 
 ## Use it in StreamElements (adds `!snow` for chat)
 
-1. Upload the 8 pictures from `assets` to your StreamElements media library.
+1. Pick a colour folder in `assets` and upload its 8 pictures to your StreamElements media library.
 2. Make a new overlay with the canvas size in the table and add a **Custom widget**.
 3. Open its editor and paste `widget.html`, `widget.css`, `widget.js` and `fields.json` into the HTML, CSS, JS and FIELDS tabs.
 4. Make the widget as big as the canvas, at position 0, 0.

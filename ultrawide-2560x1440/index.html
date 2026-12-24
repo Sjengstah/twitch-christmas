@@ -9,8 +9,8 @@
      "Celebrations All In One" pack; lights are separate layers so they can twinkle without a video. -->
 <div id="stage">
   <canvas id="drift" width="1910" height="60"></canvas>
-  <div id="tree" class="deco"><img class="base" src="../assets/xmas_tree_base.webp"><img class="l l1" src="../assets/xmas_tree_l1.webp"><img class="l l2" src="../assets/xmas_tree_l2.webp"><img class="l l3" src="../assets/xmas_tree_l3.webp"></div>
-  <div id="garland" class="deco"><img class="base" src="../assets/xmas_gar_base.webp"><img class="l l1" src="../assets/xmas_gar_l1.webp"><img class="l l2" src="../assets/xmas_gar_l2.webp"><img class="l l3" src="../assets/xmas_gar_l3.webp"></div>
+  <div id="tree" class="deco"><img class="base" src="../assets/classic/xmas_tree_base.webp"><img class="l l1" src="../assets/classic/xmas_tree_l1.webp"><img class="l l2" src="../assets/classic/xmas_tree_l2.webp"><img class="l l3" src="../assets/classic/xmas_tree_l3.webp"></div>
+  <div id="garland" class="deco"><img class="base" src="../assets/classic/xmas_gar_base.webp"><img class="l l1" src="../assets/classic/xmas_gar_l1.webp"><img class="l l2" src="../assets/classic/xmas_gar_l2.webp"><img class="l l3" src="../assets/classic/xmas_gar_l3.webp"></div>
   <canvas id="snow" width="1280" height="720"></canvas>
 </div>
 
@@ -18,6 +18,7 @@
 <script>
 // ===== SETTINGS: change these, save the file, then click "Refresh" on the source in OBS =====
 const settings = {
+  theme: "classic",       // colours: classic / blue / gold / purple / pink
   showTree: "yes",        // christmas tree: yes / no
   treeSide: "left",       // tree on the left or the right
   treeX: 10,              // tree: distance from that side (pixels)
@@ -35,5 +36,6 @@ const settings = {
 };
 // ===== end of the settings =====
 for (const [k, v] of new URLSearchParams(location.search)) if (k in settings) settings[k] = v;
+for (const img of document.images) img.src = img.getAttribute('src').replace('/classic/', '/' + settings.theme + '/');   // pick the colour set
 window.dispatchEvent(new CustomEvent('onWidgetLoad', { detail: { fieldData: settings } }));
 </script></body></html>

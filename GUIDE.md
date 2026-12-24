@@ -20,6 +20,21 @@ A higher `garlandTop` puts the garland lower.
 
 Open your overlay, click the widget and change the settings on the left. Then save the overlay.
 
+## Change the colours
+
+![The five colour sets](previews/colours.jpg)
+
+**OBS version:** change the `theme` line in `index.html` to `"classic"`, `"blue"`, `"gold"`, `"purple"` or `"pink"`. Use small letters.
+
+```js
+  theme: "blue",
+```
+
+**StreamElements version:** upload the 8 pictures from the colour folder you like (for example `assets/blue`) and pick them in the
+8 **Picture** fields of the widget. The files have the same names in every colour folder, so upload one colour at a time.
+
+You can also mix: for example the tree from `gold` and the garland from `classic` in StreamElements.
+
 ## Examples
 
 Change only the lines shown. Leave the rest as it is.
@@ -87,6 +102,7 @@ Change only the lines shown. Leave the rest as it is.
 
 | Setting | What it does | Ultrawide | Regular |
 |---|---|---|---|
+| `theme` | Colour set (OBS version only) | `"classic"` | `"classic"` |
 | `showTree` | Christmas tree, `"yes"` or `"no"` | `"yes"` | `"yes"` |
 | `treeSide` | `"left"` or `"right"` | `"left"` | `"left"` |
 | `treeX` | Tree: distance from that side | `10` | `10` |
@@ -104,7 +120,7 @@ Change only the lines shown. Leave the rest as it is.
 
 ## Use your own pictures
 
-Replace a file in `assets` with your own transparent picture and keep the same file name.
+Replace a file in a colour folder, such as `assets/classic`, with your own transparent picture and keep the same file name.
 
 - **Tree:** `xmas_tree_base.webp`, 720x900 pixels.
 - **Garland:** `xmas_gar_base.webp`, 2560x160 pixels.
@@ -114,6 +130,7 @@ Replace a file in `assets` with your own transparent picture and keep the same f
 ## Something is wrong?
 
 - **Nothing shows up:** keep the folders together. `index.html` needs the `assets` folder next to its own folder.
+- **The tree and garland are gone but it still snows:** the name after `theme` is probably misspelled.
 - **Everything disappeared after an edit:** a comma or quote is probably missing. Download the file again and make the change once more.
 - **Your change does not show:** click **Refresh cache of current page** in the source properties.
 - **The overlay is too big or too small:** the width and height of the Browser source must match the folder name.
