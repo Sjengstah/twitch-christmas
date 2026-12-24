@@ -1,0 +1,136 @@
+{
+  "showTree": {
+    "type": "dropdown",
+    "label": "Christmas tree",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "treeSide": {
+    "type": "dropdown",
+    "label": "Tree: which side",
+    "value": "left",
+    "options": {
+      "left": "Left",
+      "right": "Right"
+    }
+  },
+  "treeSize": {
+    "type": "slider",
+    "label": "Tree height in pixels",
+    "value": 380,
+    "min": 150,
+    "max": 700,
+    "step": 10
+  },
+  "showGarland": {
+    "type": "dropdown",
+    "label": "Garland",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "garlandTop": {
+    "type": "number",
+    "label": "Garland: distance from the top in pixels",
+    "value": -6,
+    "min": -60,
+    "max": 950
+  },
+  "showDrift": {
+    "type": "dropdown",
+    "label": "Snow lying along the bottom",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "twinkle": {
+    "type": "number",
+    "label": "Lights: seconds per twinkle",
+    "value": 4.8,
+    "min": 1,
+    "max": 20,
+    "step": 0.2
+  },
+  "every": {
+    "type": "number",
+    "label": "Snow shower every ... minutes (0 = never)",
+    "value": 10,
+    "min": 0,
+    "max": 120
+  },
+  "seconds": {
+    "type": "number",
+    "label": "Snow shower length in seconds",
+    "value": 60,
+    "min": 10,
+    "max": 600
+  },
+  "amount": {
+    "type": "slider",
+    "label": "How much snow",
+    "value": 130,
+    "min": 40,
+    "max": 500,
+    "step": 10
+  },
+  "chatSnow": {
+    "type": "dropdown",
+    "label": "Chat can start a shower with !snow (once a minute)",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    }
+  },
+  "testSnow": {
+    "type": "button",
+    "label": "Let it snow now (test)"
+  },
+  "treeBase": {
+    "type": "image-input",
+    "label": "Picture: xmas_tree_base.webp",
+    "value": ""
+  },
+  "treeL1": {
+    "type": "image-input",
+    "label": "Picture: xmas_tree_l1.webp",
+    "value": ""
+  },
+  "treeL2": {
+    "type": "image-input",
+    "label": "Picture: xmas_tree_l2.webp",
+    "value": ""
+  },
+  "treeL3": {
+    "type": "image-input",
+    "label": "Picture: xmas_tree_l3.webp",
+    "value": ""
+  },
+  "garBase": {
+    "type": "image-input",
+    "label": "Picture: xmas_gar_base.webp",
+    "value": ""
+  },
+  "garL1": {
+    "type": "image-input",
+    "label": "Picture: xmas_gar_l1.webp",
+    "value": ""
+  },
+  "garL2": {
+    "type": "image-input",
+    "label": "Picture: xmas_gar_l2.webp",
+    "value": ""
+  },
+  "garL3": {
+    "type": "image-input",
+    "label": "Picture: xmas_gar_l3.webp",
+    "value": ""
+  }
+}

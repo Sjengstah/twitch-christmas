@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- Stand-alone version (1920x1080): use this file directly as a Browser Source in OBS, no StreamElements needed.
+     Change the settings below, or add them to the address: index.html?treeSide=right&every=5
+     (!snow in chat only works in the StreamElements version.) -->
+<html><head><meta charset="utf-8"><title>Twitch Christmas overlay 1920x1080</title><link rel="stylesheet" href="widget.css"></head><body>
+<!-- Christmas decoration (StreamElements custom widget, 1920x1080, fully transparent background).
+     Sits on top of the normal overlays: garland along the top edge, tree bottom left, snow lying along the bottom edge,
+     and a snow shower every few minutes (or when chat types !snow). Pictures were rendered in Unreal from the
+     "Celebrations All In One" pack; lights are separate layers so they can twinkle without a video. -->
+<div id="stage">
+  <canvas id="drift" width="1920" height="60" data-full="yes"></canvas>
+  <div id="tree" class="deco"><img class="base" src="../assets/xmas_tree_base.webp"><img class="l l1" src="../assets/xmas_tree_l1.webp"><img class="l l2" src="../assets/xmas_tree_l2.webp"><img class="l l3" src="../assets/xmas_tree_l3.webp"></div>
+  <div id="garland" class="deco"><img class="base" src="../assets/xmas_gar_base.webp"><img class="l l1" src="../assets/xmas_gar_l1.webp"><img class="l l2" src="../assets/xmas_gar_l2.webp"><img class="l l3" src="../assets/xmas_gar_l3.webp"></div>
+  <canvas id="snow" width="960" height="540"></canvas>
+</div>
+
+<script src="widget.js"></script>
+<script>
+const settings = {
+  "showTree": "yes",
+  "treeSide": "left",
+  "treeSize": 380,
+  "showGarland": "yes",
+  "garlandTop": -6,
+  "showDrift": "yes",
+  "twinkle": 4.8,
+  "every": 10,
+  "seconds": 60,
+  "amount": 130,
+  "chatSnow": "yes"
+};
+for (const [k, v] of new URLSearchParams(location.search)) if (k in settings) settings[k] = v;
+window.dispatchEvent(new CustomEvent('onWidgetLoad', { detail: { fieldData: settings } }));
+</script></body></html>
