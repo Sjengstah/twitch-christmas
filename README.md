@@ -3,6 +3,11 @@
 A transparent Christmas overlay for OBS and StreamElements: a garland with twinkling lights, a decorated tree with
 presents, snow lying along the bottom, and a snow shower every few minutes.
 
+[![The ultrawide overlay in OBS, with twinkling lights and falling snow](previews/demo.webp)](previews/demo.mp4)
+
+*The ultrawide version in OBS, on top of my own stream layout (the red and grey bars are not included).
+Click for the [full video](previews/demo.mp4).*
+
 | Folder | Canvas | Made for |
 |---|---|---|
 | [`ultrawide-2560x1440`](ultrawide-2560x1440) | 2560x1440 | Ultrawide (21:9) games on a 16:9 canvas with a bar above and below. The garland hangs under the top bar, the tree and the snow sit on the bottom bar. |
