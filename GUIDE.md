@@ -118,15 +118,6 @@ Change only the lines shown. Leave the rest as it is.
 | `amount` | How many snowflakes | `170` | `130` |
 | `chatSnow` | `!snow` in chat, StreamElements only | `"yes"` | `"yes"` |
 
-## Use your own pictures
-
-Replace a file in a colour folder, such as `assets/classic`, with your own transparent picture and keep the same file name.
-
-- **Tree:** `xmas_tree_base.webp`, 720x900 pixels.
-- **Garland:** `xmas_gar_base.webp`, 2560x160 pixels.
-- The files ending in `_l1`, `_l2` and `_l3` are the lights. They lie exactly on top of the tree or garland and fade in and out.
-  With your own tree or garland, replace them too, or use empty transparent pictures of the same size.
-
 ## Something is wrong?
 
 - **Nothing shows up:** keep the folders together. `index.html` needs the `assets` folder next to its own folder.
