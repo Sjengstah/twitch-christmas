@@ -63,6 +63,24 @@ You can move, resize or hide the tree, the garland and the snow. The [guide](GUI
 
 Free to use on your stream. You may change it and share it with others. Have a merry Christmas!
 
+## My other projects
+
+**Websites**
+
+- [PlaysOnLinux](https://playsonlinux.com): a searchable catalog of software, hardware, guides and communities for gaming on Linux.
+- [TuxGamesVerdict](https://tuxgamesverdict.com): does it play on Linux? Verdicts from real players.
+
+**On GitHub**
+
+- [kde-desktop-themes](https://github.com/Sjengstah/kde-desktop-themes): fan-made KDE Plasma 6 themes inspired by LCARS, F1, Dutch football, Maastricht, Star Wars and Stargate.
+- [lcars-desktop](https://github.com/Sjengstah/lcars-desktop): a Star Trek LCARS look for KDE Plasma 6.
+- [rbr-desktop](https://github.com/Sjengstah/rbr-desktop): an unofficial F1 Red Bull Racing-style desktop for KDE Plasma 6.
+- [All my public repositories](https://github.com/Sjengstah?tab=repositories)
+
+## Feedback
+
+Do you have feedback, a question or an idea? You can reach me on my Discord: https://discord.gg/4R8VmVHcnQ
+
 ## Credits
 
 The pictures were rendered in Unreal Engine with models from the Fab pack
