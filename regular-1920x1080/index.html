@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- Stand-alone version (1920x1080): use this file directly as a Browser Source in OBS, no StreamElements needed.
-     Change the settings below, or add them to the address: index.html?treeSide=right&every=5
+     Change the settings below. GUIDE.md explains them with pictures.
      (!snow in chat only works in the StreamElements version.) -->
 <html><head><meta charset="utf-8"><title>Twitch Christmas overlay 1920x1080</title><link rel="stylesheet" href="widget.css"></head><body>
 <!-- Christmas decoration (StreamElements custom widget, 1920x1080, fully transparent background).
@@ -16,19 +16,24 @@
 
 <script src="widget.js"></script>
 <script>
+// ===== SETTINGS: change these, save the file, then click "Refresh" on the source in OBS =====
 const settings = {
-  "showTree": "yes",
-  "treeSide": "left",
-  "treeSize": 380,
-  "showGarland": "yes",
-  "garlandTop": -6,
-  "showDrift": "yes",
-  "twinkle": 4.8,
-  "every": 10,
-  "seconds": 60,
-  "amount": 130,
-  "chatSnow": "yes"
+  showTree: "yes",        // christmas tree: yes / no
+  treeSide: "left",       // tree on the left or the right
+  treeX: 10,              // tree: distance from that side (pixels)
+  treeBottom: 4,          // tree: distance from the bottom (pixels, higher number = higher up)
+  treeSize: 380,          // tree: height (pixels)
+  showGarland: "yes",     // garland: yes / no
+  garlandTop: -6,         // garland: distance from the top (pixels)
+  showDrift: "yes",       // line of lying snow: yes / no
+  driftBottom: 0,         // lying snow: distance from the bottom (pixels)
+  twinkle: 4.8,           // seconds per twinkle of the lights
+  every: 10,              // a snow shower every ... minutes (0 = never)
+  seconds: 60,            // how long a shower lasts
+  amount: 130,            // how many snowflakes
+  chatSnow: "yes",        // !snow in chat: yes / no (StreamElements only)
 };
+// ===== end of the settings =====
 for (const [k, v] of new URLSearchParams(location.search)) if (k in settings) settings[k] = v;
 window.dispatchEvent(new CustomEvent('onWidgetLoad', { detail: { fieldData: settings } }));
 </script></body></html>

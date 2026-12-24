@@ -55,8 +55,10 @@ window.addEventListener('onWidgetLoad', o => {
   const on = k => F[k] !== 'no';
   $('tree').classList.toggle('off', !on('showTree')); $('garland').classList.toggle('off', !on('showGarland')); $('drift').classList.toggle('off', !on('showDrift'));
   $('tree').classList.toggle('right', F.treeSide === 'right');
-  const st = $('stage').style; st.setProperty('--treeH', (Number(F.treeSize) || 500) + 'px'); st.setProperty('--tw', (Number(F.twinkle) || 4.8) + 's');
-  st.setProperty('--garTop', (F.garlandTop === undefined || F.garlandTop === '' ? 150 : Number(F.garlandTop)) + 'px');
+  const st = $('stage').style; if (Number(F.treeSize)) st.setProperty('--treeH', Number(F.treeSize) + 'px'); st.setProperty('--tw', (Number(F.twinkle) || 4.8) + 's');
+  // positions in pixels; an empty setting keeps the standard place from the CSS
+  const px = (name, v) => { if (v !== undefined && v !== '' && !isNaN(v)) st.setProperty(name, Number(v) + 'px'); };
+  px('--garTop', F.garlandTop); px('--treeX', F.treeX); px('--treeBottom', F.treeBottom); px('--driftBottom', F.driftBottom);
   drift();
   const every = Number(F.every), sec = Number(F.seconds) || 60;
   clearInterval(timer);

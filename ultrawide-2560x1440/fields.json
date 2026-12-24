@@ -17,6 +17,20 @@
       "right": "Right"
     }
   },
+  "treeX": {
+    "type": "number",
+    "label": "Tree: distance from that side in pixels",
+    "value": 10,
+    "min": -300,
+    "max": 2560
+  },
+  "treeBottom": {
+    "type": "number",
+    "label": "Tree: distance from the bottom in pixels",
+    "value": 140,
+    "min": -300,
+    "max": 1440
+  },
   "treeSize": {
     "type": "slider",
     "label": "Tree height in pixels",
@@ -49,6 +63,13 @@
       "yes": "Yes",
       "no": "No"
     }
+  },
+  "driftBottom": {
+    "type": "number",
+    "label": "Lying snow: distance from the bottom in pixels",
+    "value": 174,
+    "min": -60,
+    "max": 1440
   },
   "twinkle": {
     "type": "number",

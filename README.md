@@ -25,7 +25,7 @@ The coloured backgrounds are only there for the pictures. The overlay itself is 
 3. Set width and height to the canvas size in the table.
 4. Put the source at the top of the list.
 
-To change settings, open `index.html` in a text editor. They are at the bottom of the file.
+**Want to move the tree or change the snow?** See the [guide](GUIDE.md).
 
 ## Use it in StreamElements (adds `!snow` for chat)
 
@@ -36,17 +36,13 @@ To change settings, open `index.html` in a text editor. They are at the bottom o
 5. In the widget settings, pick the matching picture for each of the 8 **Picture** fields.
 6. Copy the overlay link into a Browser source in OBS. Keep that link private.
 
-## Settings
+## Move and change things
 
-| Setting | What it does |
-|---|---|
-| `showTree`, `showGarland`, `showDrift` | `yes` or `no`: tree, garland, snow along the bottom |
-| `treeSide`, `treeSize` | `left` or `right`, and the height in pixels |
-| `garlandTop` | Distance of the garland from the top in pixels. For ultrawide without bars, try `-8` |
-| `twinkle` | Seconds per twinkle of the lights |
-| `every`, `seconds` | A snow shower every ... minutes (`0` = never), and how long it lasts |
-| `amount` | How many snowflakes |
-| `chatSnow` | `yes` or `no`: `!snow` in chat starts a shower, at most once a minute (StreamElements only) |
+You can move, resize or hide the tree, the garland and the snow. The [guide](GUIDE.md) shows how, with a picture and ready-made examples.
+
+## Sharing
+
+Free to use on your stream. You may change it and share it with others. Have a merry Christmas!
 
 ## Credits
 

@@ -5,9 +5,9 @@ html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
 .deco img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
 .off { display: none; }
 #garland { left: 0; top: var(--garTop, 150px); width: 2560px; height: 160px; }
-#tree { left: 10px; bottom: 140px; width: calc(var(--treeH, 500px) * .8); height: var(--treeH, 500px); transform-origin: 50% 100%; }
-#tree.right { left: auto; right: 10px; }
-#drift { left: 0; top: 1206px; transform-origin: 50% 100%; transform: scaleY(.6); transition: transform 40s ease-in-out; }
+#tree { left: var(--treeX, 10px); bottom: var(--treeBottom, 140px); width: calc(var(--treeH, 500px) * .8); height: var(--treeH, 500px); transform-origin: 50% 100%; }
+#tree.right { left: auto; right: var(--treeX, 10px); }
+#drift { left: 0; bottom: var(--driftBottom, 174px); transform-origin: 50% 100%; transform: scaleY(.6); transition: transform 40s ease-in-out; }
 #drift.deep { transform: scaleY(1); }
 #snow { left: 0; top: 0; width: 2560px; height: 1440px; }
 /* only opacity is animated: cheap for the graphics card, important while gaming */
